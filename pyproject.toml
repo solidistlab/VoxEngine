@@ -1,0 +1,24 @@
+[build-system]
+requires = ["scikit-build-core>=0.11", "pybind11>=3.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "voxengine"
+version = "0.1.0"
+description = "Sparse voxel grids, triangle meshes, multi-field volumes and level-set motion"
+keywords = ["voxels", "sparse-grid", "level-set", "signed-distance-field", "mesh"]
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "docs/licenses/*.txt"]
+
+[project.urls]
+Repository = "https://github.com/solidistlab/VoxEngine"
+Owner = "https://github.com/solidistlab"
+
+[tool.scikit-build]
+cmake.version = ">=3.18"
+wheel.packages = []
+
+[tool.scikit-build.cmake.define]
+VOXENGINE_BUILD_PYTHON = "ON"
+VOXENGINE_BUILD_TESTS = "OFF"

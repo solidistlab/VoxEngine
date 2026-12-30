@@ -1,0 +1,33 @@
+if(NOT TARGET glfw)
+    include(FetchContent)
+    if(POLICY CMP0135)
+        cmake_policy(SET CMP0135 NEW)
+    endif()
+    set(GLFW_BUILD_EXAMPLES OFF)
+    set(GLFW_BUILD_TESTS OFF)
+    set(GLFW_BUILD_DOCS OFF)
+    set(GLFW_INSTALL OFF)
+    FetchContent_Declare(glfw
+        URL https://codeload.github.com/glfw/glfw/zip/refs/tags/3.4
+        DOWNLOAD_NAME glfw-3.4.zip
+        URL_HASH SHA256=a133ddc3d3c66143eba9035621db8e0bcf34dba1ee9514a9e23e96afd39fd57a)
+    FetchContent_MakeAvailable(glfw)
+    get_directory_property(_glfw_version DIRECTORY "${glfw_SOURCE_DIR}" DEFINITION PROJECT_VERSION)
+    message(STATUS "VoxEngine GLFW ${_glfw_version} (source)")
+endif()
+
+add_library(veng_renderer STATIC glfw.cpp)
+target_link_libraries(veng_renderer PUBLIC veng PRIVATE glfw OpenGL::GL)
+add_executable(voxengine_renderer main.cpp)
+target_link_libraries(voxengine_renderer PRIVATE veng_renderer)
+if(MSVC)
+    target_compile_options(veng_renderer PRIVATE /W4 /WX /utf-8 /EHsc)
+else()
+    target_compile_options(veng_renderer PRIVATE -Wall -Wextra -Werror)
+endif()
+
+if(VOXENGINE_BUILD_TESTS)
+    add_executable(test_renderer "${PROJECT_SOURCE_DIR}/tests/test_renderer.cpp")
+    target_link_libraries(test_renderer PRIVATE veng_renderer)
+    add_test(NAME voxengine_renderer_geometry COMMAND test_renderer)
+endif()

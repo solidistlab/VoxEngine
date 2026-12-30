@@ -1,0 +1,275 @@
+{
+  "canonical": [
+    "api/field.h",
+    "api/levelset.h",
+    "api/map.h",
+    "api/solve.h",
+    "api/step.h",
+    "core/bitmap_runs.h",
+    "core/block_layout.h",
+    "core/bounding_box.h",
+    "core/concurrent_memo.h",
+    "core/coord_types.h",
+    "core/equal_range.h",
+    "core/grid_index.h",
+    "core/intrusive_interner.h",
+    "core/keyed_intern.h",
+    "core/linked_bucket_chain.h",
+    "core/linked_result_cache.h",
+    "core/memory_usage.h",
+    "core/morton.h",
+    "core/open_address.h",
+    "core/operation_cache.h",
+    "core/shared_indexed_arena.h",
+    "core/simple_bucket_chain.h",
+    "core/storage.h",
+    "core/union_find.h",
+    "core/value_traits.h",
+    "core/word_hash.h",
+    "field/adapt/sparse_grid.h",
+    "field/adapt/tree.h",
+    "field/adapt/tree_ops.h",
+    "field/adapt/volume_topology.h",
+    "field/base/metric.h",
+    "field/base/view.h",
+    "field/ops/connect.h",
+    "field/ops/corners.h",
+    "field/ops/crossings.h",
+    "field/ops/distance.h",
+    "field/ops/extend.h",
+    "field/ops/grid.h",
+    "field/ops/mesh.h",
+    "field/ops/measure.h",
+    "field/ops/morphology.h",
+    "field/ops/pyramid.h",
+    "field/ops/region.h",
+    "field/ops/sample.h",
+    "field/ops/scanline.h",
+    "field/ops/sparse.h",
+    "field/ops/stencil.h",
+    "field/ops/walk.h",
+    "geom/axis_rotation.h",
+    "geom/box_faces.h",
+    "geom/box_plane_volume.h",
+    "geom/clipped_cube_volume.h",
+    "geom/clipped_surface.h",
+    "geom/grid_ray_walk.h",
+    "geom/iso_contour2.h",
+    "geom/lattice_permutation.h",
+    "geom/marching_cubes.h",
+    "geom/median_bvh.h",
+    "geom/plane_column.h",
+    "geom/plane_fit.h",
+    "geom/plane_offset.h",
+    "geom/polygon2.h",
+    "geom/radial_grid_walk.h",
+    "geom/ray_box.h",
+    "geom/segment_chain.h",
+    "geom/signed_distance2.h",
+    "geom/surface_intersection.h",
+    "geom/triangle_quad_fit.h",
+    "geom/triangle_mesh.h",
+    "gpu/d3d11.h",
+    "io/indexed_grid.h",
+    "io/sparse_grid.h",
+    "io/value_codec.h",
+    "io/volume.h",
+    "io/volume_block.h",
+    "io/vsg1.h",
+    "levelset/base.h",
+    "levelset/field.h",
+    "levelset/motion.h",
+    "levelset/narrow_band.h",
+    "levelset/redistance.h",
+    "math/angular_integral.h",
+    "math/arrival_time.h",
+    "math/bisection.h",
+    "math/curvature.h",
+    "math/differential.h",
+    "math/directional_eikonal.h",
+    "math/eikonal.h",
+    "math/eno2.h",
+    "math/fixed_point.h",
+    "math/gaussian.h",
+    "math/gradient.h",
+    "math/hamilton_jacobi.h",
+    "math/laplacian.h",
+    "math/matrix3.h",
+    "math/rk2.h",
+    "math/spectral.h",
+    "math/time_step.h",
+    "math/weighted_eikonal.h",
+    "math/weighted_sum.h",
+    "renderer/show.h",
+    "solver/adapt.h",
+    "solver/cartesian.h",
+    "solver/multigrid.h",
+    "solver/normal_motion.h",
+    "solver/pcg.h",
+    "solver/poisson.h",
+    "solver/reaction_diffusion.h",
+    "solver/shallow_water.h",
+    "solver/wave.h",
+    "solver/wave_equation.h",
+    "tree/data/gen_handle.h",
+    "tree/data/leaf_block.h",
+    "tree/data/nary_tree.h",
+    "tree/data/node_handle.h",
+    "tree/data/node_header.h",
+    "tree/data/topo_node.h",
+    "tree/data/topology_visitor.h",
+    "tree/data/transient_dag.h",
+    "tree/data/tree_topology.h",
+    "tree/data/tree_visitor.h",
+    "tree/ops/block_repack.h",
+    "tree/ops/column_query.h",
+    "tree/ops/dag_algorithms.h",
+    "tree/ops/hierarchy_components.h",
+    "tree/ops/leaf_batches.h",
+    "tree/ops/occurrence_copy.h",
+    "tree/ops/ordered_sweep.h",
+    "tree/ops/paired_neighborhood.h",
+    "tree/ops/paired_projection.h",
+    "tree/ops/payload_paths.h",
+    "tree/ops/region_copy.h",
+    "tree/ops/sparse_tree_paths.h",
+    "tree/ops/spatial_query.h",
+    "tree/ops/tree_build_plan.h",
+    "tree/ops/tree_import.h",
+    "tree/ops/tree_multi_transform.h",
+    "tree/ops/tree_neighborhood_transform.h",
+    "tree/ops/tree_patch.h",
+    "tree/ops/tree_query.h",
+    "tree/ops/tree_reduce.h",
+    "tree/ops/tree_refine.h",
+    "tree/ops/tree_transform.h",
+    "tree/ops/uniform_subtree.h",
+    "tree/view/block_halo.h",
+    "tree/view/block_neighborhood.h",
+    "tree/view/child_window.h",
+    "tree/view/neighborhood.h",
+    "tree/view/node_neighborhood.h",
+    "tree/view/spatial_tree.h",
+    "tree/view/tree_read_view.h",
+    "tree/walk/ordered_state_fold.h",
+    "tree/walk/recursive_driver.h",
+    "tree/walk/spatial_driver.h",
+    "tree/walk/state_traversal.h",
+    "tree/walk/state_visit.h",
+    "tree/walk/sweep.h"
+  ],
+  "modules": {
+    "core": {
+      "dependencies": []
+    },
+    "math": {
+      "dependencies": [
+        "core"
+      ]
+    },
+    "geom": {
+      "dependencies": [
+        "core",
+        "math"
+      ]
+    },
+    "tree/data": {
+      "dependencies": [
+        "core"
+      ]
+    },
+    "tree/view": {
+      "dependencies": [
+        "core",
+        "tree/data"
+      ]
+    },
+    "tree/walk": {
+      "dependencies": [
+        "core",
+        "tree/data"
+      ]
+    },
+    "tree/ops": {
+      "dependencies": [
+        "core",
+        "tree/data",
+        "tree/view",
+        "tree/walk"
+      ]
+    },
+    "field/base": {
+      "dependencies": [
+        "core"
+      ]
+    },
+    "field/ops": {
+      "dependencies": [
+        "core",
+        "field/base",
+        "math",
+        "geom"
+      ]
+    },
+    "gpu": {
+      "dependencies": [
+        "field/adapt",
+        "levelset"
+      ]
+    },
+    "renderer": {
+      "dependencies": [
+        "field/adapt",
+        "field/ops",
+        "geom"
+      ]
+    },
+    "io": {
+      "dependencies": [
+        "core",
+        "math",
+        "tree/data",
+        "field/adapt"
+      ]
+    },
+    "levelset": {
+      "dependencies": [
+        "core",
+        "field/base",
+        "field/ops",
+        "math"
+      ]
+    },
+    "field/adapt": {
+      "dependencies": [
+        "core",
+        "tree/data",
+        "tree/view",
+        "tree/walk",
+        "tree/ops",
+        "field/base",
+        "field/ops",
+        "levelset"
+      ]
+    },
+    "solver": {
+      "dependencies": [
+        "core",
+        "field/base",
+        "field/ops",
+        "math"
+      ]
+    },
+    "api": {
+      "dependencies": [
+        "core",
+        "field/base",
+        "field/ops",
+        "field/adapt",
+        "levelset",
+        "solver",
+        "geom"
+      ]
+    }
+  }
+}
